@@ -119,4 +119,3 @@ Le volume `redis-data` permet de conserver les données même si le conteneur es
 ---
 
 N'hésitez pas à adapter ce guide selon vos besoins ou à consulter la documentation officielle pour des cas d'usage avancés.
-# dockerRedis
